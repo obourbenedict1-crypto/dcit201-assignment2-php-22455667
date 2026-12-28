@@ -1,8 +1,8 @@
 # DCIT 201 Assignment 2 – Object-Oriented Programming Principles in PHP
 
-**Full name:** [Your Full Name]  
+**Full name:** [OBOUR BENEDICT YLEKU-ANO]  
 **Student ID:** 22455667  
-**Public repository:** [Paste your GitHub repository URL here]
+**Public repository:** [https://github.com/obourbenedict1-crypto/dcit201-assignment2-php-22455667.git]
 
 > Replace the name, student ID and repository link before submission. Each PHP file also has a name/ID comment at the top.
 
